@@ -27,7 +27,7 @@ Welcome to the ibm-wave5-coworking wiki!
 
 
 
-# Client experience(consider all scenario)# 
+# Client experience(consider all scenario)
 
 1.what if client search for space and it is not available in preferred location?
 2.what if client found location but cost is too high?
@@ -49,7 +49,7 @@ Welcome to the ibm-wave5-coworking wiki!
 5.what if client is unavailable at the time of discussion?
 6.what if client cancelled the deal?
 
-# Platform#
+# Platform
 1.What if client is not genuine?
 2.what if Space owner is not genuine?
 3.what if payment is not going as per the standard?
