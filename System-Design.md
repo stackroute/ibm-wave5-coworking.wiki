@@ -9,13 +9,22 @@ Welcome to the ibm-wave5-coworking wiki!
 6.Infrastructure:- Organisational structures and facilities.
 7.Cost:-
 8.Contact:-
-9.Services:- Authorization,authentication,Security,internet,wireless fidelity
+9.Services:- Authorisation,authentication,Security,internet,wireless fidelity
 
 
-# **StakeHolders**:
+# **Stake Holders**:
 
+* Internal Stake Holders
+1.Platform Owner: 
+2.Financial Sponsors:
+3.project team: 
+
+* External Stakeholders
 1.Owner: Who is Posting  on our Platform
 2.Client: Who search for Space
+
+
+
 
 # Client experience(consider all scenario)# 
 
@@ -27,8 +36,21 @@ Welcome to the ibm-wave5-coworking wiki!
 6.what if client directly contact with owner without using platform?
 7.what if client likes the location but details of location are incomplete?
 8.what if someone find the location but found that given information is false?
+9.what if the availability status is not updated properly?   
+10.what if space owner cancel the deal?
 
+# Space Owner experience(consider all scenario)
 
-# Owner experience(consider all scenario)
+1.What if space owner gets fake registration?
+2.What if space owner do not get any response?
+3.What if space owner got many responses?
+4.what if client is exceeding the subscribed duration? 
+5.what if client is unavailable at the time of discussion?
+6.what if client cancelled the deal?
 
-
+# Platform# # 
+1.What if client is not genuine?
+2.what if Space owner is not genuine?
+3.what if payment is not going as per the standard?
+4.what if client get contact details of space owner from platform and contact to space owner directly? 
+5.what if there is no response from client as well as space owner?
