@@ -10,6 +10,7 @@ Welcome to the ibm-wave5-coworking wiki!
 7.Cost:-
 8.Contact:-
 9.Services:- Authorisation,authentication,Security,internet,wireless fidelity
+10.Subscription:
 
 
 # **Stake Holders**:
@@ -48,7 +49,7 @@ Welcome to the ibm-wave5-coworking wiki!
 5.what if client is unavailable at the time of discussion?
 6.what if client cancelled the deal?
 
-# Platform# # 
+# Platform#
 1.What if client is not genuine?
 2.what if Space owner is not genuine?
 3.what if payment is not going as per the standard?
