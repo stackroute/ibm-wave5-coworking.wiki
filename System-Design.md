@@ -55,3 +55,5 @@ Welcome to the ibm-wave5-coworking wiki!
 3.what if payment is not going as per the standard?
 4.what if client get contact details of space owner from platform and contact to space owner directly? 
 5.what if there is no response from client as well as space owner?
+6.what if the space owner is promoting false information about space?
+
