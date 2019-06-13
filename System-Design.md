@@ -44,7 +44,7 @@ Welcome to the IBM-Wave5-Coworking wiki!
 
 1. What if the space owner gets fake registration?
 2. What if space owner does not get any response?
-3. What if the space owner got many responses?
+3. What if the space owner got many responses and there is no availability of space?
 4. what if the client is exceeding the subscribed duration? 
 5. what if the client is unavailable at the time of discussion?
 6. what if the client cancelled the deal?
