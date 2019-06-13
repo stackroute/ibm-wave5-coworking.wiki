@@ -1,7 +1,7 @@
 Welcome to the ibm-wave5-coworking wiki!
  
 # Terminologies:
-1.Space:- Co-working space,apartment,property,ground,building,duplex,house,etc
+1. Space:- Co-working space,apartment,property,ground,building,duplex,house,etc
 2.Owner:- The one who is having space.
 3.Client:- The one who wants space on rent or lease.
 4.Size:- 
