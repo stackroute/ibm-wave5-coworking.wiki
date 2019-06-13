@@ -17,6 +17,7 @@ We need a web-based tool to manage a Coworking chain invested by an organisation
 5. Services:- Authorisation, authentication, Security, internet, wireless fidelity.
 6. Subscription:- An arrangement to receive something regularly by paying in advance.
 
+
 # **Stake Holders**:
 
 * Internal Stake Holders:
@@ -58,4 +59,24 @@ We need a web-based tool to manage a Coworking chain invested by an organisation
 4. what if the client gets contact details of space owner from platform and contact the space owner directly? 
 5. what if there is no response from the client as well as space owner?
 6. what if the space owner is promoting false information about space?
+
+# Amenities
+
+1. Workspace
+2. High-Speed Internet(Wi-Fi)
+3. Meeting/Conference Rooms
+4. 24*7 A/C
+5. House Keeping
+6. Cafeteria
+7. Tea/Coffee
+8. Parking
+9. Event Area
+10. Power Backup
+11. Support and Maintenance Services
+12. Secured Network with backup
+13. Repographic Facility (Copy, Scan & Print)
+14. Rental Laptop/Desktop
+15. IP Phones
+16. Security(CCTV/Access Cards)
+17. Wellness Room
 
