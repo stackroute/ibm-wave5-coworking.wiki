@@ -1,4 +1,13 @@
 Welcome to the IBM-Wave5-Co-working wiki!
+
+Co-working:
+We need a web-based tool to manage a Coworking chain invested by an organisation having investments in real estate, which has modern Co-work workspaces and resources required for the modern & mobile workforce.
+
+# Problem Statement:
+
+* Space Owner's are having Space which is idle(No Visibility, No Platform) but they don't have platform to advertise
+
+* Client need space which suits best to their requirement but they are not getting any Platform which fulfil their requirement in fastest possible time.
  
 # Terminologies:
 1. Space:- Co-working space, Co-Playing, Co-live, Apartment, Ware Houses, Buildings, Duplex, House etc
@@ -14,6 +23,7 @@ Welcome to the IBM-Wave5-Co-working wiki!
 1.Platform Owner: The One who owns Platform.
 2.Financial Sponsors: The organisation who invests in the platform.
 3.Project team: The one who develops the platform.
+4. Support/Maintenance Team: Those who maintain platform after release/Deployment.
 
 * External Stakeholders:
 1.Space Owner: The one who is Posting on Platform.
@@ -34,7 +44,7 @@ Welcome to the IBM-Wave5-Co-working wiki!
 
 # Space Owner Experience(Considering all scenarios)"
 
-1. What if the space owner gets fake registration?
+1. What if the space owner gets fake request?
 2. What if space owner does not get any response?
 3. What if the space owner got many responses and there is no availability of space?
 4. what if the client is exceeding the subscribed duration? 
