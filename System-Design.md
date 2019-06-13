@@ -52,7 +52,7 @@ Welcome to the IBM-Wave5-Coworking wiki!
 1. What if the client is not genuine?
 2. what if Space owner is not genuine?
 3. what if payment is not going as per the standard?
-4. what if the client gets contact details of space owner from platform and contact to space owner directly? 
+4. what if the client gets contact details of space owner from platform and contact the space owner directly? 
 5. what if there is no response from the client as well as space owner?
 6. what if the space owner is promoting false information about space?
 
