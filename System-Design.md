@@ -24,7 +24,7 @@ Welcome to the IBM-Wave5-Co-working wiki!
 1.Space Owner: The one who is Posting on Platform.
 2.Client: The one who searches for Space.
 
-# Client experience(consider all scenarios)
+# Client experience(considering all scenarios)
 
 1. what if client search for space and it is not available in the preferred location?
 2. what if client found location but cost is too high?
@@ -37,7 +37,7 @@ Welcome to the IBM-Wave5-Co-working wiki!
 9. what if the availability status is not updated properly?   
 10. what if space owner cancels the deal?
 
-# Space Owner experience(consider all scenarios)
+# Space Owner experience(considering all scenarios)
 
 1. What if the space owner gets fake registration?
 2. What if space owner does not get any response?
@@ -46,7 +46,7 @@ Welcome to the IBM-Wave5-Co-working wiki!
 5. what if the client is unavailable at the time of discussion?
 6. what if the client cancelled the deal?
 
-# Platform Owner experience(consider all scenarios)
+# Platform Owner experience(considering all scenarios)
 1. What if the client is not genuine?
 2. what if Space owner is not genuine?
 3. what if payment is not going as per the standard?
