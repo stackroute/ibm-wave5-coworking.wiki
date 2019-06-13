@@ -48,7 +48,7 @@ Welcome to the IBM-Wave5-Coworking wiki!
 5. what if the client is unavailable at the time of discussion?
 6. what if the client cancelled the deal?
 
-# Platform experience(consider all scenario)
+# Platform Owner experience(consider all scenario)
 1. What if the client is not genuine?
 2. what if Space owner is not genuine?
 3. what if payment is not going as per the standard?
