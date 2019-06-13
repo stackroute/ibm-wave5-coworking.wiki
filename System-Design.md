@@ -1,28 +1,27 @@
 Welcome to the IBM-Wave5-Coworking wiki!
  
 # Terminologies:
-1. Space:- Co-working space, Co-Playing, Co-live, Apartment, WareHouses, Buildings, Duplex, House etc
-2. Space Owner:- The one who is having space.
+1. Space:- Co-working space, Co-Playing, Co-live, Apartment, Ware Houses, Buildings, Duplex, House etc
+2. Space Owner:- The one who is having space and post/advertise on the platform.
 3. Client:- The one who wants space on rent or lease.
-4. Size:- Size of Space
-5. Location:- Address of Space 
+4. Size:- Size of Space.
+5. Location:- Address of Space.
 6. Infrastructure:- Organisational structures and facilities.
-7. Cost:- Cost of Space
-8. Contact:- Contact Information of Space Owner
-9. Services:- Authorisation,authentication,Security,internet,wireless fidelity
-10.Subscription:- An arrangement to receive something regularly by paying in advance
-
+7. Cost:- Cost of Space.
+8. Contact:- Contact Information of Space Owner.
+9. Services:- Authorisation,authentication,Security,internet,wireless fidelity.
+10.Subscription:- An arrangement to receive something regularly by paying in advance.
 
 # **Stake Holders**:
 
 * Internal Stake Holders
-1.Platform Owner: The One who owns Platform
-2.Financial Sponsors: The organization who invests in the platform
-3.Project team: Who developed the platform
+1.Platform Owner: The One who owns Platform.
+2.Financial Sponsors: The organisation who invests in the platform.
+3.Project team: Who developed the platform.
 
 * External Stakeholders
-1.Space Owner: Who is Posting  on our Platform
-2.Client: Who search for Space
+1.Space Owner: Who is Posting  on our Platform.
+2.Client: Who search for Space.
 
 
 
@@ -49,7 +48,7 @@ Welcome to the IBM-Wave5-Coworking wiki!
 5. what if the client is unavailable at the time of discussion?
 6. what if the client cancelled the deal?
 
-# Platform
+# Platform experience(consider all scenario)
 1. What if the client is not genuine?
 2. what if Space owner is not genuine?
 3. what if payment is not going as per the standard?
