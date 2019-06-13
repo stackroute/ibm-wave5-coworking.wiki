@@ -1,4 +1,4 @@
-Welcome to the IBM-Wave5-Coworking wiki!
+Welcome to the IBM-Wave5-Co-working wiki!
  
 # Terminologies:
 1. Space:- Co-working space, Co-Playing, Co-live, Apartment, Ware Houses, Buildings, Duplex, House etc
@@ -21,8 +21,8 @@ Welcome to the IBM-Wave5-Coworking wiki!
 3.Project team: The one who develops the platform.
 
 * External Stakeholders
-1.Space Owner: The one who is Posting  on our Platform.
-2.Client: The one who search for Space.
+1.Space Owner: The one who is Posting  on the Platform.
+2.Client: The one who searches for Space.
 
 
 
