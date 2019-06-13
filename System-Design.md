@@ -17,11 +17,11 @@ Welcome to the IBM-Wave5-Coworking wiki!
 * Internal Stake Holders
 1.Platform Owner: The One who owns Platform.
 2.Financial Sponsors: The organisation who invests in the platform.
-3.Project team: Who developed the platform.
+3.Project team: The one who developed the platform.
 
 * External Stakeholders
-1.Space Owner: Who is Posting  on our Platform.
-2.Client: Who search for Space.
+1.Space Owner: The one who is Posting  on our Platform.
+2.Client: The one who search for Space.
 
 
 
