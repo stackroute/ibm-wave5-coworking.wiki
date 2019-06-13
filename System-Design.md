@@ -1,16 +1,16 @@
-Welcome to the ibm-wave5-coworking wiki!
+Welcome to the IBM-Wave5-Coworking wiki!
  
 # Terminologies:
 1. Space:- Co-working space,apartment,property,ground,building,duplex,house,etc
 2. Owner:- The one who is having space.
 3. Client:- The one who wants space on rent or lease.
-4. Size:-
-5. location:-
+4. Size:- Size of Space
+5. Location:- Address of Space 
 6. Infrastructure:- Organisational structures and facilities.
-7. Cost:-
-8. Contact:-
+7. Cost:- Cost of Space
+8. Contact:- Contact Information of Space Owner
 9. Services:- Authorisation,authentication,Security,internet,wireless fidelity
-10. Subscription:
+10. Subscription:- 
 
 
 # **Stake Holders**:
