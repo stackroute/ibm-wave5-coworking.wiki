@@ -5,7 +5,8 @@ Welcome to the IBM-Wave5-Coworking wiki!
 2. Space Owner:- The one who is having space and post/advertise on the platform.
 3. Client:- The one who wants space on rent or lease.
 4. Size:- Size of Space.
-5. Location:- Address of Space.
+5. Location:- City of Space.
+6. Localities:- Particular address or particular locality.
 6. Infrastructure:- Organisational structures and facilities.
 7. Cost:- Cost of Space.
 8. Contact:- Contact Information of Space Owner.
@@ -17,7 +18,7 @@ Welcome to the IBM-Wave5-Coworking wiki!
 * Internal Stake Holders
 1.Platform Owner: The One who owns Platform.
 2.Financial Sponsors: The organisation who invests in the platform.
-3.Project team: The one who developed the platform.
+3.Project team: The one who develops the platform.
 
 * External Stakeholders
 1.Space Owner: The one who is Posting  on our Platform.
