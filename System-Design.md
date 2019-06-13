@@ -9,7 +9,7 @@ Welcome to the IBM-Wave5-Coworking wiki!
 6. Infrastructure:- Organisational structures and facilities.
 7. Cost:- Cost of Space.
 8. Contact:- Contact Information of Space Owner.
-9. Services:- Authorisation,authentication,Security,internet,wireless fidelity.
+9. Services:- Authorisation, authentication, Security, internet, wireless fidelity.
 10.Subscription:- An arrangement to receive something regularly by paying in advance.
 
 # **Stake Holders**:
