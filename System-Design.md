@@ -21,11 +21,8 @@ Welcome to the IBM-Wave5-Co-working wiki!
 3.Project team: The one who develops the platform.
 
 * External Stakeholders
-1.Space Owner: The one who is Posting  on the Platform.
+1.Space Owner: The one who is Posting on Platform.
 2.Client: The one who searches for Space.
-
-
-
 
 # Client experience(consider all scenarios)
 
