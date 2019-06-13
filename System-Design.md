@@ -4,14 +4,9 @@ Welcome to the IBM-Wave5-Co-working wiki!
 1. Space:- Co-working space, Co-Playing, Co-live, Apartment, Ware Houses, Buildings, Duplex, House etc
 2. Space Owner:- The one who is having space and post/advertise on the platform.
 3. Client:- The one who wants space on rent or lease.
-4. Size:- Size of Space.
-5. Location:- City of Space.
-6. Localities:- Particular address or particular locality.
-6. Infrastructure:- Organisational structures and facilities.
-7. Cost:- Cost of Space.
-8. Contact:- Contact Information of Space Owner.
-9. Services:- Authorisation, authentication, Security, internet, wireless fidelity.
-10.Subscription:- An arrangement to receive something regularly by paying in advance.
+4. Property:- Organisational structures and facilities.
+5. Services:- Authorisation, authentication, Security, internet, wireless fidelity.
+6. Subscription:- An arrangement to receive something regularly by paying in advance.
 
 # **Stake Holders**:
 
@@ -28,8 +23,8 @@ Welcome to the IBM-Wave5-Co-working wiki!
 
 1. what if client search for space and it is not available in the preferred location?
 2. what if client found location but cost is too high?
-3. what if space is affordable but infrastructure is not as per requirement?
-4. what if infrastructure is as per requirement but size is not sufficient?
+3. what if space is affordable but property is not as per requirement?
+4. what if property is as per requirement but size is not sufficient?
 5. what if the client is unable to contact Space owner?
 6. what if client directly contact with the owner without using our platform?
 7. what if the client likes the location but details of location are incomplete?
