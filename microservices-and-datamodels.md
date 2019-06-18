@@ -42,11 +42,9 @@ category:Category
 
 
 
-
-
-
-
-
-
 # user-authentication
+User:
+email_id:string
+password:string
+role:string
 
