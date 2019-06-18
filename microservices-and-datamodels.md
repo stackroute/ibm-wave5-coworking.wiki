@@ -1,21 +1,23 @@
 # user-service:
-registration:
-User
-name:string
-password:string
-email_Id:string
-contactNumber:string
-uid:string
-address:string
+## registration:
+### User
+{
+`name:string`
+`password:string`
+`email_Id:string`
+`contactNumber:string`
+`uid:string`
+`address:string`
+}
 
 
-Category:
+### Category:
 categoryId:int
 categoryName:string
 space:Space
 
 
-Address:
+### Address:
 buildingNumber:string
 area:string
 city:string
@@ -24,10 +26,10 @@ country:string
 pincode:int
 
 
-Amenities:
+### Amenities:
 
 
-Space:
+### Space:
 spaceId:int
 spaceName:string
 spaceLocation:string
@@ -37,20 +39,20 @@ address:Address
 totalPrice:double
 
 
-profile:
-user:User
-category:Category
+### Profile:
+user: User
+category: Category
 
 
 
-# user-authentication
+## # user-authentication
 User:
 email_id:string
-password:string
-role:string
+password: string
+role: string
 
 
-# workspace-service
+## # workspace-service
 Category:
 categoryId:int
 categoryName:string
@@ -64,10 +66,10 @@ status:boolean
 amenities:Amenities
 address:Address
 
-Amenities:
+## Amenities:
 
 
-Address:
+## Address:
 buildingNumber:string
 area:string
 city:string
@@ -75,19 +77,19 @@ state:string
 country:string
 pincode:int
 
-Location:
+## Location:
 locationId:int
 locationName:string
 space:Space
 
 
-# recommendation-service
+## # recommendation-service
 Category:
 categoryId:int
 categoryName:string
 space:Space
 
-Space:
+## Space:
 spaceId:int
 spaceName:string
 spaceLocation:string
