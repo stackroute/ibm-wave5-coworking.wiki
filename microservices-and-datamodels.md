@@ -30,6 +30,20 @@ pincode:int<br>
 
 ## Amenities:
 {
+wiFi: boolean<br>
+AC: boolean<br>
+houseKeeping : boolean<br>
+cafeteria : boolean<br>
+teaAndCoffee: boolean<br>
+parking:boolean<br>
+eventArea:boolean<br>
+powerBackup:boolean<br>
+supportAndMaintenance:boolean<br>
+securedNetwork:boolean<br>
+repographicFacility:boolean  (Copy, Scan & Print)<br>
+ipPhones:boolean<br>
+security:boolean  (CCTV/Access Cards)<br>
+wellnessRoom:boolean<br>
 }
 
 ## Space:
