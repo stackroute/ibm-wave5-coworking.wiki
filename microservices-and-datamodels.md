@@ -2,12 +2,12 @@
 ## registration:
 ### User
 {
-`name:string`
-`password:string`
-`email_Id:string`
-`contactNumber:string`
-`uid:string`
-`address:string`
+name:string
+password:string
+email_Id:string
+contactNumber:string
+uid:string
+address:string<br>
 }
 
 
