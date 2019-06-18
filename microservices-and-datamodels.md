@@ -1,5 +1,5 @@
-# user-service:
-## registration:
+**# user-service:**
+## User Registration:
 ### **User**
 {<br>
 name:string<br>
