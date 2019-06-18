@@ -113,4 +113,29 @@ space:Space
 
 
 # booking-service
+BookSpace:
+booking_Id:int
+space:Space
+
+Space:
+spaceId:int
+spaceName:string
+spaceLocation:string
+status:boolean
+amenities:Amenities
+address:Address
+
+Amenities:
+
+
+Address:
+buildingNumber:string
+area:string
+city:string
+state:string
+country:string
+pincode:int
+
+
+
 
