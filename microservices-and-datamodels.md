@@ -48,3 +48,33 @@ email_id:string
 password:string
 role:string
 
+
+# workspace-service
+Category:
+categoryId:int
+categoryName:string
+space:Space
+
+Space:
+spaceId:int
+spaceName:string
+spaceLocation:string
+status:boolean
+amenities:Amenities
+address:Address
+
+Amenities:
+
+
+Address:
+buildingNumber:string
+area:string
+city:string
+state:string
+country:string
+pincode:int
+
+Location:
+locationId:int
+locationName:string
+space:Space
