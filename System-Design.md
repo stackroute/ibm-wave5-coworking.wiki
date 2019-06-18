@@ -1,13 +1,13 @@
-Welcome to the IBM-Wave5-Co-working wiki!
+Welcome to the IBM-Wave5-Coworking wiki!
 
 Co-working:
 We need a web-based tool to manage a Coworking chain invested by an organisation having investments in real estate, which has modern Co-work workspaces and resources required for the modern & mobile workforce.
 
-# Problem Statement:
+# Problem Statement:-
 
 * Space Owner's are having Space which is idle(No Visibility, No Platform) but they don't have platform to advertise
 
-* Client need space which suits best to their requirement but they are not getting any Platform which fulfil their requirement in fastest possible time.
+* Client need space which suits best to their requirement but they are not getting any Platform which fulfils their requirement in fastest possible time.
  
 # Terminologies:
 1. Space:- Co-working space, Co-Playing, Co-live, Apartment, Ware Houses, Buildings, Duplex, House etc
