@@ -1,6 +1,6 @@
 # user-service:
 ## registration:
-**User**
+### **User**
 {<br>
 name:string<br>
 password:string<br>
@@ -19,7 +19,7 @@ space:Space<br>
 }
 
 ## Address:
-{
+{<br>
 buildingNumber:string<br>
 area:string<br>
 city:string<br>
@@ -29,7 +29,7 @@ pincode:int<br>
 }
 
 ## Amenities:
-{
+{<br>
 wiFi: boolean<br>
 AC: boolean<br>
 houseKeeping : boolean<br>
@@ -47,7 +47,7 @@ wellnessRoom:boolean<br>
 }
 
 ## Space:
-{
+{<br>
 spaceId:int<br>
 spaceName:string<br>
 spaceLocation:string<br>
@@ -58,7 +58,7 @@ totalPrice:double<br>
 }
 
 ## Profile:
-{
+{<br>
 user: User<br>
 category: Category<br>
 }
@@ -67,7 +67,7 @@ category: Category<br>
 
 # User-authentication
 ## User:
-{
+{<br>
 email_id:string<br>
 password: string<br>
 role: string<br>
@@ -76,14 +76,14 @@ role: string<br>
 
 # Workspace-service
 ## Category:
-{
+{<br>
 categoryId:int<br>
 categoryName:string<br>
 space:Space<br>
 }
 
 ## Space:
-{
+{<br>
 spaceId:int<br>
 spaceName:string<br>
 spaceLocation:string<br>
@@ -93,10 +93,26 @@ address:Address<br>
 }
 
 ## Amenities:
+{<br>
+wiFi: boolean<br>
+AC: boolean<br>
+houseKeeping : boolean<br>
+cafeteria : boolean<br>
+teaAndCoffee: boolean<br>
+parking:boolean<br>
+eventArea:boolean<br>
+powerBackup:boolean<br>
+supportAndMaintenance:boolean<br>
+securedNetwork:boolean<br>
+repographicFacility:boolean  (Copy, Scan & Print)<br>
+ipPhones:boolean<br>
+security:boolean  (CCTV/Access Cards)<br>
+wellnessRoom:boolean<br>
+}
 
 
 ## Address:
-{
+{<br>
 buildingNumber:string<br>
 area:string<br>
 city:string<br>
@@ -106,7 +122,7 @@ pincode:int<br>
 }
 
 ## Location:
-{
+{<br>
 locationId:int<br>
 locationName:string<br>
 space:Space<br>
@@ -115,14 +131,14 @@ space:Space<br>
 
 # Recommendation-service
 ## Category:
-{
+{<br>
 categoryId:int<br>
 categoryName:string<br>
 space:Space<br>
 }
 
 ## Space:
-{
+{<br>
 spaceId:int<br>
 spaceName:string<br>
 spaceLocation:string<br>
@@ -132,12 +148,26 @@ address:Address<br>
 }
 
 ## Amenities:
-{
+{<br>
+wiFi: boolean<br>
+AC: boolean<br>
+houseKeeping : boolean<br>
+cafeteria : boolean<br>
+teaAndCoffee: boolean<br>
+parking:boolean<br>
+eventArea:boolean<br>
+powerBackup:boolean<br>
+supportAndMaintenance:boolean<br>
+securedNetwork:boolean<br>
+repographicFacility:boolean  (Copy, Scan & Print)<br>
+ipPhones:boolean<br>
+security:boolean  (CCTV/Access Cards)<br>
+wellnessRoom:boolean<br>
 }
 
 
 ## Address:
-{
+{<br>
 buildingNumber:string<br>
 area:string<br>
 city:string<br>
@@ -147,7 +177,7 @@ pincode:int<br>
 }
 
 ## Location:
-{
+{<br>
 locationId:int<br>
 locationName:string<br>
 space:Space<br>
@@ -157,13 +187,13 @@ space:Space<br>
 # Booking-service
 
 ## BookSpace:
-{
+{<br>
 booking_Id:int<br>
 space:Space<br>
 }
 
 ## Space:
-{
+{<br>
 spaceId:int<br>
 spaceName:string<br>
 spaceLocation:string<br>
@@ -173,11 +203,25 @@ address:Address<br>
 }
 
 ## Amenities:
-{
+{<br>
+wiFi: boolean<br>
+AC: boolean<br>
+houseKeeping : boolean<br>
+cafeteria : boolean<br>
+teaAndCoffee: boolean<br>
+parking:boolean<br>
+eventArea:boolean<br>
+powerBackup:boolean<br>
+supportAndMaintenance:boolean<br>
+securedNetwork:boolean<br>
+repographicFacility:boolean  (Copy, Scan & Print)<br>
+ipPhones:boolean<br>
+security:boolean  (CCTV/Access Cards)<br>
+wellnessRoom:boolean<br>
 }
 
 ## Address:
-{
+{<br>
 buildingNumber:string<br>
 area:string<br>
 city:string<br>
