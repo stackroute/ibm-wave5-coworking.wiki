@@ -7,10 +7,14 @@ password:String
 
 Registration:
 {
-Role:
+Role: Radio Button
 userName:String
 email_id:String
 Contact_Number:int
 Password: String
 Confirm_Password: String
 }
+Booking{
+
+}
+
