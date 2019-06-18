@@ -34,6 +34,7 @@ spaceLocation:string
 status:boolean
 amenities:Amenities
 address:Address
+totalPrice:double
 
 
 profile:
