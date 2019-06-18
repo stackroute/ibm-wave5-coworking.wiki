@@ -1,6 +1,6 @@
 # user-service:
 ## registration:
-### User
+**User**
 {<br>
 name:string<br>
 password:string<br>
@@ -11,72 +11,71 @@ address:string<br>
 }
 
 
-### Category:
+## Category:
 {<br>
-categoryId:int
-categoryName:string
+categoryId:int<br>
+categoryName:string<br>
 space:Space<br>
 }
 
-### Address:
+## Address:
 {
-buildingNumber:string
-area:string
-city:string
-state:string
-country:string
-pincode:int
+buildingNumber:string<br>
+area:string<br>
+city:string<br>
+state:string<br>
+country:string<br>
+pincode:int<br>
+}
+
+## Amenities:
+{
+}
+
+## Space:
+{
+spaceId:int<br>
+spaceName:string<br>
+spaceLocation:string<br>
+status:boolean<br>
+amenities:Amenities<br>
+address:Address<br>
+totalPrice:double<br>
+}
+
+## Profile:
+{
+user: User<br>
+category: Category<br>
 }
 
 
-### Amenities:
-{
-}
 
-### Space:
+# User-authentication
+## User:
 {
-spaceId:int
-spaceName:string
-spaceLocation:string
-status:boolean
-amenities:Amenities
-address:Address
-totalPrice:double
-}
-
-### Profile:
-{
-user: User
-category: Category
+email_id:string<br>
+password: string<br>
+role: string<br>
 }
 
 
-
-## # user-authentication
-User:
+# Workspace-service
+## Category:
 {
-email_id:string
-password: string
-role: string
+categoryId:int<br>
+categoryName:string<br>
+space:Space<br>
 }
 
-
-## # workspace-service
-Category:
+## Space:
 {
-categoryId:int
-categoryName:string
-space:Space
-}
-
-Space:
-{
-spaceId:int
-spaceName:string
-spaceLocation:string
-status:boolean
-amenities:Amenities
-address:Address
+spaceId:int<br>
+spaceName:string<br>
+spaceLocation:string<br>
+status:boolean<br>
+amenities:Amenities<br>
+address:Address<br>
 }
 
 ## Amenities:
@@ -84,92 +83,93 @@ address:Address
 
 ## Address:
 {
-buildingNumber:string
-area:string
-city:string
-state:string
-country:string
-pincode:int
+buildingNumber:string<br>
+area:string<br>
+city:string<br>
+state:string<br>
+country:string<br>
+pincode:int<br>
 }
 
 ## Location:
 {
-locationId:int
-locationName:string
-space:Space
+locationId:int<br>
+locationName:string<br>
+space:Space<br>
 }
 
 
-## # recommendation-service
-Category:
+# Recommendation-service
+## Category:
 {
-categoryId:int
-categoryName:string
-space:Space
+categoryId:int<br>
+categoryName:string<br>
+space:Space<br>
 }
 
 ## Space:
 {
-spaceId:int
-spaceName:string
-spaceLocation:string
-status:boolean
-amenities:Amenities
-address:Address
+spaceId:int<br>
+spaceName:string<br>
+spaceLocation:string<br>
+status:boolean<br>
+amenities:Amenities<br>
+address:Address<br>
 }
 
-Amenities:
+## Amenities:
 {
 }
 
 
-Address:
+## Address:
 {
-buildingNumber:string
-area:string
-city:string
-state:string
+buildingNumber:string<br>
+area:string<br>
+city:string<br>
+state:string<br>
+country:string<br>
+pincode:int<br>
+}
+
+## Location:
+{
+locationId:int<br>
+locationName:string<br>
+space:Space<br>
+}
+
+
+# Booking-service
+
+## BookSpace:
+{
+booking_Id:int<br>
+space:Space<br>
+}
+
+## Space:
+{
+spaceId:int<br>
+spaceName:string<br>
+spaceLocation:string<br>
+status:boolean<br>
+amenities:Amenities<br>
+address:Address<br>
+}
+
+## Amenities:
+{
+}
+
+## Address:
+{
+buildingNumber:string<br>
+area:string<br>
+city:string<br>
+state:string<br>
 country:string
-pincode:int
-}
-
-Location:
-{
-locationId:int
-locationName:string
-space:Space
-}
-
-
-# booking-service
-{
-BookSpace:
-booking_Id:int
-space:Space
-}
-
-Space:
-{
-spaceId:int
-spaceName:string
-spaceLocation:string
-status:boolean
-amenities:Amenities
-address:Address
-}
-
-Amenities:
-{
-}
-
-Address:
-{
-buildingNumber:string
-area:string
-city:string
-state:string
-country:string
-pincode:int
+pincode:int<br>
 }
 
 
