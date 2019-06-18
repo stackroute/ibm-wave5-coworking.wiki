@@ -30,9 +30,9 @@ pincode:int<br>
 
 ## Amenities:
 {<br>
-wiFi: boolean<br>
-AC: boolean<br>
-houseKeeping : boolean<br>
+Wifi: boolean<br>
+air_Conditioner: boolean<br>
+house_Keeping : boolean<br>
 cafeteria : boolean<br>
 teaAndCoffee: boolean<br>
 parking:boolean<br>
