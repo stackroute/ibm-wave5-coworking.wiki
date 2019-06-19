@@ -190,6 +190,9 @@ space:Space<br>
 {<br>
 booking_Id:int<br>
 space:Space<br>
+start_date:date<br>
+end_date:date<br>
+price:double<br>
 }
 
 ## Space:
