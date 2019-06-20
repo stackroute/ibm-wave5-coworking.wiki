@@ -7,7 +7,7 @@ password:string<br>
 email_Id:string<br>
 contactNumber:string<br>
 aadhar_no:string<br>
-address:string<br>
+address:Address<br>
 }
 
 ## Address:
