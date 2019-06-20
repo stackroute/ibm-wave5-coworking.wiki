@@ -6,16 +6,8 @@ name:string<br>
 password:string<br>
 email_Id:string<br>
 contactNumber:string<br>
-uid:string<br>
+aadhar_no:string<br>
 address:string<br>
-}
-
-
-## Category:
-{<br>
-categoryId:int<br>
-categoryName:string<br>
-space:Space<br>
 }
 
 ## Address:
@@ -50,11 +42,17 @@ wellnessRoom:boolean<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceLocation:string<br>
-status:boolean<br>
+location:Location
+category:Category
 amenities:Amenities<br>
 address:Address<br>
-totalPrice:double<br>
+price:BigDecimal<br>
+}
+
+## Category:
+{<br>
+categoryId:int<br>
+categoryName:string<br>
 }
 
 ## Profile:
@@ -86,10 +84,11 @@ space:Space<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceLocation:string<br>
+location:Location
 status:boolean<br>
 amenities:Amenities<br>
 address:Address<br>
+price:BigDecimal<br>
 }
 
 ## Amenities:
@@ -122,11 +121,11 @@ pincode:int<br>
 }
 
 ## Location:
-{<br>
-locationId:int<br>
-locationName:string<br>
-space:Space<br>
+{
+latitude:double
+longitude:double
 }
+
 
 
 # Recommendation-service
@@ -141,10 +140,11 @@ space:Space<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceLocation:string<br>
+location:Location
 status:boolean<br>
 amenities:Amenities<br>
 address:Address<br>
+price:BigDecimal<br>
 }
 
 ## Amenities:
@@ -177,11 +177,11 @@ pincode:int<br>
 }
 
 ## Location:
-{<br>
-locationId:int<br>
-locationName:string<br>
-space:Space<br>
+{
+latitude:double
+longitude:double
 }
+
 
 
 # Booking-service
@@ -205,6 +205,13 @@ amenities:Amenities<br>
 address:Address<br>
 }
 
+Category:
+{<br>
+categoryId:int<br>
+categoryName:string<br>
+space:Space<br>
+}
+
 ## Amenities:
 {<br>
 wiFi: boolean<br>
@@ -223,6 +230,14 @@ security:boolean  (CCTV/Access Cards)<br>
 wellnessRoom:boolean<br>
 }
 
+Location:
+
+{
+latitude:double
+longitude:double
+}
+
+
 ## Address:
 {<br>
 buildingNumber:string<br>
@@ -231,6 +246,12 @@ city:string<br>
 state:string<br>
 country:string
 pincode:int<br>
+}
+
+# Location:
+{
+latitude:double
+longitude:double
 }
 
 
