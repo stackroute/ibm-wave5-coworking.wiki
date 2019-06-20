@@ -3,12 +3,24 @@ User Registration:
 ### **User**
 {<br>
 name:string<br>
-password:string<br>
 email_Id:string<br>
 contactNumber:string<br>
+password:string<br>
+address:string<br>
 aadhar_no:string<br>
-address:Address<br>
 }
+
+## Space:
+{<br>
+spaceId:int<br>
+spaceName:string<br>
+location:Location
+category:Category
+amenities:Amenities<br>
+address:Address<br>
+total_price:BigDecimal<br>
+}
+
 
 ## Address:
 {<br>
@@ -38,57 +50,52 @@ security:boolean  (CCTV/Access Cards)<br>
 wellnessRoom:boolean<br>
 }
 
-## Space:
-{<br>
-spaceId:int<br>
-spaceName:string<br>
-location:Location
-category:Category
-amenities:Amenities<br>
-address:Address<br>
-price:BigDecimal<br>
-}
 
 ## Category:
 {<br>
 categoryId:int<br>
 categoryName:string<br>
+price:BigDecimal<br>
 }
 
 ## Profile:
 {<br>
-user: User<br>
-category: Category<br>
+user:User<br>
+space:Space<br>
 }
 
-
-
-# User-authentication
+# User-authentication-service
 ## User:
 {<br>
-email_id:string<br>
-password: string<br>
+id:int<br>
+name:string<br>
 role: string<br>
+password: string<br>
 }
 
 
 # Workspace-service
-## Category:
-{<br>
-categoryId:int<br>
-categoryName:string<br>
-space:Space<br>
-}
-
 ## Space:
 {<br>
 spaceId:int<br>
 spaceName:string<br>
+category:Category<br>
 location:Location
-status:boolean<br>
 amenities:Amenities<br>
 address:Address<br>
 price:BigDecimal<br>
+}
+
+## Category:
+{<br>
+categoryId:int<br>
+categoryName:string<br>
+}
+
+## Location:
+{
+latitude:double
+longitude:double
 }
 
 ## Amenities:
@@ -109,7 +116,6 @@ security:boolean  (CCTV/Access Cards)<br>
 wellnessRoom:boolean<br>
 }
 
-
 ## Address:
 {<br>
 buildingNumber:string<br>
@@ -119,16 +125,21 @@ state:string<br>
 country:string<br>
 pincode:int<br>
 }
-
-## Location:
-{
-latitude:double
-longitude:double
-}
-
 
 
 # Recommendation-service
+
+## Space:
+{<br>
+spaceId:int<br>
+spaceName:string<br>
+category:Category<br>
+location:Location<br>
+amenities:Amenities<br>
+address:Address<br>
+price:BigDecimal<br>
+}
+
 ## Category:
 {<br>
 categoryId:int<br>
@@ -136,15 +147,10 @@ categoryName:string<br>
 space:Space<br>
 }
 
-## Space:
-{<br>
-spaceId:int<br>
-spaceName:string<br>
-location:Location
-status:boolean<br>
-amenities:Amenities<br>
-address:Address<br>
-price:BigDecimal<br>
+## Location:
+{
+latitude:double
+longitude:double
 }
 
 ## Amenities:
@@ -175,13 +181,6 @@ state:string<br>
 country:string<br>
 pincode:int<br>
 }
-
-## Location:
-{
-latitude:double
-longitude:double
-}
-
 
 
 # Booking-service
@@ -190,17 +189,18 @@ longitude:double
 {<br>
 booking_Id:int<br>
 space:Space<br>
+category:Category<br>
 start_date:date<br>
 end_date:date<br>
-price:double<br>
+price:BigDecimal<br>
 }
 
 ## Space:
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceLocation:string<br>
-status:boolean<br>
+category:Category<br>
+location:Location<br>
 amenities:Amenities<br>
 address:Address<br>
 }
@@ -209,8 +209,14 @@ Category:
 {<br>
 categoryId:int<br>
 categoryName:string<br>
-space:Space<br>
 }
+
+Location:
+{
+latitude:double
+longitude:double
+}
+
 
 ## Amenities:
 {<br>
@@ -229,14 +235,6 @@ ipPhones:boolean<br>
 security:boolean  (CCTV/Access Cards)<br>
 wellnessRoom:boolean<br>
 }
-
-Location:
-
-{
-latitude:double
-longitude:double
-}
-
 
 ## Address:
 {<br>
@@ -246,12 +244,6 @@ city:string<br>
 state:string<br>
 country:string
 pincode:int<br>
-}
-
-# Location:
-{
-latitude:double
-longitude:double
 }
 
 
