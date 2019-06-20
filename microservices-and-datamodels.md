@@ -35,19 +35,9 @@ pincode:int<br>
 ## Amenities:
 {<br>
 Wifi: boolean<br>
-air_Conditioner: boolean<br>
 house_Keeping : boolean<br>
-cafeteria : boolean<br>
-teaAndCoffee: boolean<br>
-parking:boolean<br>
-eventArea:boolean<br>
 powerBackup:boolean<br>
-supportAndMaintenance:boolean<br>
-securedNetwork:boolean<br>
-repographicFacility:boolean  (Copy, Scan & Print)<br>
-ipPhones:boolean<br>
 security:boolean  (CCTV/Access Cards)<br>
-wellnessRoom:boolean<br>
 }
 
 
@@ -98,22 +88,13 @@ latitude:double
 longitude:double
 }
 
+
 ## Amenities:
 {<br>
-wiFi: boolean<br>
-AC: boolean<br>
-houseKeeping : boolean<br>
-cafeteria : boolean<br>
-teaAndCoffee: boolean<br>
-parking:boolean<br>
-eventArea:boolean<br>
+Wifi: boolean<br>
+house_Keeping : boolean<br>
 powerBackup:boolean<br>
-supportAndMaintenance:boolean<br>
-securedNetwork:boolean<br>
-repographicFacility:boolean  (Copy, Scan & Print)<br>
-ipPhones:boolean<br>
 security:boolean  (CCTV/Access Cards)<br>
-wellnessRoom:boolean<br>
 }
 
 ## Address:
@@ -153,24 +134,14 @@ latitude:double
 longitude:double
 }
 
+
 ## Amenities:
 {<br>
-wiFi: boolean<br>
-AC: boolean<br>
-houseKeeping : boolean<br>
-cafeteria : boolean<br>
-teaAndCoffee: boolean<br>
-parking:boolean<br>
-eventArea:boolean<br>
+Wifi: boolean<br>
+house_Keeping : boolean<br>
 powerBackup:boolean<br>
-supportAndMaintenance:boolean<br>
-securedNetwork:boolean<br>
-repographicFacility:boolean  (Copy, Scan & Print)<br>
-ipPhones:boolean<br>
 security:boolean  (CCTV/Access Cards)<br>
-wellnessRoom:boolean<br>
 }
-
 
 ## Address:
 {<br>
@@ -217,23 +188,12 @@ latitude:double
 longitude:double
 }
 
-
 ## Amenities:
 {<br>
-wiFi: boolean<br>
-AC: boolean<br>
-houseKeeping : boolean<br>
-cafeteria : boolean<br>
-teaAndCoffee: boolean<br>
-parking:boolean<br>
-eventArea:boolean<br>
+Wifi: boolean<br>
+house_Keeping : boolean<br>
 powerBackup:boolean<br>
-supportAndMaintenance:boolean<br>
-securedNetwork:boolean<br>
-repographicFacility:boolean  (Copy, Scan & Print)<br>
-ipPhones:boolean<br>
 security:boolean  (CCTV/Access Cards)<br>
-wellnessRoom:boolean<br>
 }
 
 ## Address:
