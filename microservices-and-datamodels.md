@@ -14,6 +14,7 @@ aadhar_no:string<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
+spaceImage:image
 location:Location
 category:Category
 amenities:Amenities<br>
@@ -69,23 +70,25 @@ password: string<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
+spaceImage:image<br>
 category:Category<br>
 location:Location
 amenities:Amenities<br>
 address:Address<br>
-price:BigDecimal<br>
+total_price:BigDecimal<br>
 }
 
 ## Category:
 {<br>
 categoryId:int<br>
 categoryName:string<br>
+price: BigDecimal
 }
 
 ## Location:
-{
-latitude:double
-longitude:double
+{<br>
+latitude:double<br>
+longitude:double<br>
 }
 
 
@@ -114,11 +117,12 @@ pincode:int<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
+spaceImage:image
 category:Category<br>
 location:Location<br>
 amenities:Amenities<br>
 address:Address<br>
-price:BigDecimal<br>
+total_price:BigDecimal<br>
 }
 
 ## Category:
@@ -126,6 +130,7 @@ price:BigDecimal<br>
 categoryId:int<br>
 categoryName:string<br>
 space:Space<br>
+price:BigDecimal<br>
 }
 
 ## Location:
@@ -170,16 +175,19 @@ price:BigDecimal<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
+spaceImage:image
 category:Category<br>
 location:Location<br>
 amenities:Amenities<br>
 address:Address<br>
+total_price:BigDecimal<br>
 }
 
 Category:
 {<br>
 categoryId:int<br>
 categoryName:string<br>
+price:BigDecimal<br>
 }
 
 Location:
