@@ -80,6 +80,7 @@
                    spaceId:int
                    spaceName:string
                    spaceImageUrl:string
+                   total_price:BigDecimal
                   
                        category:
                         {
