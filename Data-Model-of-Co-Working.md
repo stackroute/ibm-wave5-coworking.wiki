@@ -12,8 +12,8 @@
                address:string
                aadhar_no:string
                
-           Space:
-             {
+             Space:
+              {
                spaceId:int
                spaceName:string
                spaceImageUrl:string
@@ -24,22 +24,22 @@
                total_price:BigDecimal
               }
              
-               Location:
-                 {
+              Location:
+                {
                   latitude:double
                   longitude:double
-                  }
+                 }
 
 
-                Address:
-                 {
+              Address:
+               {
                   buildingNumber:string
                   area:string
                   city:string
                   state:string
                   country:string
                   pincode:int
-                 } 
+                } 
           
                Amenities:
                 {
@@ -151,18 +151,18 @@
                        }
             
 
-                    Address:
-                     {
-                       buildingNumber:string
-                       area:string
-                       city:string
-                       state:string
-                       country:string
-                       pincode:int
-                      }
+                      Address:
+                       {
+                         buildingNumber:string
+                         area:string
+                         city:string
+                         state:string
+                         country:string
+                         pincode:int
+                       }
             
  
-           }
+             }
 
 # 5. Booking-service:
             
