@@ -50,7 +50,7 @@
                   price:BigDecimal
                  }
 
-# 2. User-Profile
+### User-Profile
 
              Profile:
                  {
@@ -59,7 +59,7 @@
                   }
 
 
-# 3. User-authentication-service
+# 2. User-authentication-service
 
                 User:
                  {
@@ -69,7 +69,7 @@
                   password: string
                    }
  
-# 4. Workspace-service
+# 3. Workspace-service
      Space:
        {
         spaceId:int
@@ -112,7 +112,7 @@
           pincode:int
          }
 
-# 5. Recommendation-service
+# 4. Recommendation-service
          Space:
           {
             spaceId:int
@@ -157,7 +157,7 @@
                 pincode:int
                }
 
-# 6. Booking-service
+# 5. Booking-service
              BookSpace:
              {
                booking_Id:int
