@@ -24,6 +24,13 @@
                address:Address
                total_price:BigDecimal
               }
+             
+               Location:
+                 {
+                  latitude:double
+                  longitude:double
+                  }
+
 
              Address:
               {
