@@ -17,46 +17,41 @@
                          spaceId:int
                          spaceName:string
                          spaceImageUrl:string
-                         location:Location
-                         category:Category
-                         amenities:Amenities
-                         address:Address
                          total_price:BigDecimal
-                        }
-             
-                        Location:
-                           {
-                            latitude:double
-                            longitude:double
-                           }
+                       
+                             Location:
+                               {
+                                 latitude:double
+                                 longitude:double
+                                }
 
 
-                        Address:
-                         {
-                            buildingNumber:string
-                            area:string
-                            city:string
-                            state:string
-                            country:string
-                            pincode:int
-                          } 
+                                Address:
+                                 {
+                                   buildingNumber:string
+                                   area:string
+                                   city:string
+                                   state:string
+                                   country:string
+                                   pincode:int
+                                  } 
           
-                        Amenities:
-                           {
-                             Wifi: boolean
-                             house_Keeping : boolean
-                             powerBackup:boolean
-                             security:boolean (CCTV/Access Cards)
-                             longitude:double
-                            }
+                                 Amenities:
+                                  {
+                                     Wifi: boolean
+                                     house_Keeping : boolean
+                                     powerBackup:boolean
+                                     security:boolean (CCTV/Access Cards)
+                                     longitude:double
+                                   }
 
-                           Category:
-                             {
-                               categoryId:int
-                               categoryName:string
-                               price:BigDecimal
-                              }
-                 }
+                                 Category:
+                                   {
+                                    categoryId:int
+                                    categoryName:string
+                                    price:BigDecimal
+                                    }
+                   }
 
 ### User-Profile
 
