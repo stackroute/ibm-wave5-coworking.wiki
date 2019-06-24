@@ -11,8 +11,7 @@
                password:string
                address:string
                aadhar_no:string
-               }
-
+               
            Space:
              {
                spaceId:int
@@ -32,30 +31,31 @@
                   }
 
 
-             Address:
-              {
-                buildingNumber:string
-                area:string
-                city:string
-                state:string
-                country:string
-                pincode:int
-               } 
+                Address:
+                 {
+                  buildingNumber:string
+                  area:string
+                  city:string
+                  state:string
+                  country:string
+                  pincode:int
+                 } 
           
-             Amenities:
-               {
-                Wifi: boolean
-                house_Keeping : boolean
-                powerBackup:boolean
-                security:boolean (CCTV/Access Cards)
+               Amenities:
+                {
+                  Wifi: boolean
+                  house_Keeping : boolean
+                  powerBackup:boolean
+                  security:boolean (CCTV/Access Cards)
                 }
 
-            Category:
+               Category:
                 {
                   categoryId:int
                   categoryName:string
                   price:BigDecimal
                  }
+           }
 
 ### User-Profile
 
@@ -78,46 +78,45 @@
 
  
 # 3. Workspace-service
+                
                 Space:
                    {
                    spaceId:int
                    spaceName:string
                    spaceImageUrl:string
                   
-
-                category:
-                  {
-                    categoryId:int
-                    categoryName:string
-                    price: BigDecimal                                                 
-                   }
+                       category:
+                        {
+                         categoryId:int
+                         categoryName:string
+                         price: BigDecimal                                                 
+                        }
                     
-                location:
-                    {
-                      latitude:double
-                      longitude:double          
-                    } 
+                       location:
+                        {
+                         latitude:double
+                         longitude:double          
+                         } 
 
-                amenities:
-                   {  
-                      Wifi: boolean
-                      house_Keeping : boolean
-                      powerBackup:boolean
-                      security:boolean (CCTV/Access Cards)
-                   }
+                      amenities:
+                        {  
+                          Wifi: boolean
+                          house_Keeping : boolean
+                          powerBackup:boolean
+                          security:boolean (CCTV/Access Cards)
+                         }
                      
-                    
-                address:
-                   {
-                       buildingNumber: string
-                       area:string
-                       city:string
-                       state:string
-                       country:string
-                       pincode: 560095                   
-                   }
+                       address:
+                        {
+                          buildingNumber: string
+                          area:string
+                          city:string
+                          state:string
+                          country:string
+                          pincode: 560095                   
+                         }
 
- }
+                     }
 
 # 4. Recommendation-service
    
@@ -163,7 +162,7 @@
                       }
             
  
-       }
+           }
 
 # 5. Booking-service:
             
