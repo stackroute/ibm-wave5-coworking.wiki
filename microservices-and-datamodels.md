@@ -14,9 +14,9 @@ aadhar_no:string<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceImage<br>
-location:Location
-category:Category
+spaceImageUrl:string<br>
+location:Location<br>
+category:Category<br>
 amenities:Amenities<br>
 address:Address<br>
 total_price:BigDecimal<br>
@@ -70,7 +70,7 @@ password: string<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceImage<br>
+spaceImageUrl:string<br>
 category:Category<br>
 location:Location
 amenities:Amenities<br>
@@ -117,7 +117,7 @@ pincode:int<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceImage<br>
+spaceImageUrl:string<br>
 category:Category<br>
 location:Location<br>
 amenities:Amenities<br>
@@ -175,7 +175,7 @@ price:BigDecimal<br>
 {<br>
 spaceId:int<br>
 spaceName:string<br>
-spaceImage<br>
+spaceImageUrl:string<br>
 category:Category<br>
 location:Location<br>
 amenities:Amenities<br>
