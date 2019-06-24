@@ -1,72 +1,75 @@
 #Data Model of Co-Working:
 
 # user-service:
-## User Registration:
+## 1. User Registration:
+ 
+           User:
+             {
+               name:string
+               email_Id:string
+               contactNumber:string
+               password:string
+               address:string
+               aadhar_no:string
+               }
 
-1. User:
-    {
-      name:string
-      email_Id:string
-      contactNumber:string
-      password:string
-      address:string
-      aadhar_no:string
-     }
+           Space:
+             {
+               spaceId:int
+               spaceName:string
+               spaceImageUrl:string
+               location:Location
+               category:Category
+               amenities:Amenities
+               address:Address
+               total_price:BigDecimal
+              }
 
-2. Space:
-    {
-      spaceId:int
-      spaceName:string
-      spaceImageUrl:string
-      location:Location
-      category:Category
-      amenities:Amenities
-      address:Address
-      total_price:BigDecimal
-     }
+             Address:
+              {
+                buildingNumber:string
+                area:string
+                city:string
+                state:string
+                country:string
+                pincode:int
+               } 
+          
+             Amenities:
+               {
+                Wifi: boolean
+                house_Keeping : boolean
+                powerBackup:boolean
+                security:boolean (CCTV/Access Cards)
+                }
 
-3. Address:
-     {
-       buildingNumber:string
-       area:string
-       city:string
-       state:string
-       country:string
-       pincode:int
-      }
+            Category:
+                {
+                  categoryId:int
+                  categoryName:string
+                  price:BigDecimal
+                 }
 
-4.Amenities:
-   {
-     Wifi: boolean
-     house_Keeping : boolean
-     powerBackup:boolean
-     security:boolean (CCTV/Access Cards)
-    }
+# 2. User-Profile
 
-5.Category:
-    {
-      categoryId:int
-      categoryName:string
-      price:BigDecimal
-    }
+             Profile:
+                 {
+                  user: User
+                  space: Space
+                  }
 
-6.Profile:
-     {
-       user: User
-       space: Space
-     }
 
-7.User-authentication-service
+# 3. User-authentication-service
 
-     User:
-       {
-         id:int
-         name:string
-         role: string
-         password: string
-        }
-
-8.Workspace-service
+                User:
+                 {
+                  id:int
+                  name:string
+                  role: string
+                  password: string
+                   }
+ 
+# 4. Workspace-service
      Space:
        {
         spaceId:int
@@ -109,7 +112,7 @@
           pincode:int
          }
 
-9.Recommendation-service
+# 5. Recommendation-service
          Space:
           {
             spaceId:int
@@ -154,7 +157,7 @@
                 pincode:int
                }
 
-10.Booking-service
+# 6. Booking-service
              BookSpace:
              {
                booking_Id:int
