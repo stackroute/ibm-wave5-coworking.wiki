@@ -120,104 +120,97 @@
  }
 
 # 4. Recommendation-service
-   {
-    total_price:BigDecimal
-
+   
          Space:
           {
             spaceId:int
             spaceName:string
-            spaceImageUrl:string
-                    Category:
-                     {
+            spaceImageUrl:stringt
+            total_price:BigDecimal
+
+                     Category:
+                      {
                        categoryId:int
                        categoryName:string
                        space:Space
                        price:BigDecimal
                        }
 
-             
-
-                    Location:
+                     Location:
                       {
                        latitude:double<br>
                        longitude:double
                       }
           
 
-                   Amenities:
-                     {
-                       Wifi: boolean
-                       house_Keeping : boolean
-                       powerBackup:boolean
-                       security:boolean (CCTV/Access Cards)
-                      }
+                     Amenities:
+                      {
+                        Wifi: boolean
+                        house_Keeping : boolean
+                        powerBackup:boolean
+                        security:boolean (CCTV/Access Cards)
+                       }
             
 
-                  Address:
-                   {
-                     buildingNumber:string
-                     area:string
-                     city:string
-                     state:string
-                     country:string
-                     pincode:int
-                    }
+                    Address:
+                     {
+                       buildingNumber:string
+                       area:string
+                       city:string
+                       state:string
+                       country:string
+                       pincode:int
+                      }
             
  
        }
 
 # 5. Booking-service:
-     {
-             BookSpace:
-                {
-                   booking_Id:int
-                   start_date:date
-                   end_date:date
-                   price:BigDecimal
+            
+            BookSpace:
+               {
+                    booking_Id:int
+                    start_date:date
+                    end_date:date
+                    price:BigDecimal
                    
                        Space:
                          {
                           spaceId:int
                           spaceName:string
                           spaceImageUrl:string
-                          category:Category
-                          location:Location
-                          amenities:Amenities
-                          address:Address
                           total_price:BigDecimal
-                         }
-            
-                         Category: 
-                           {
-                             categoryId:int
-                             categoryName:string
-                             price:BigDecimal
-                            }
 
-                           Location: 
-                             {
-                                latitude:double<br>
-                                longitude:double
-                              }
-             
-                             Amenities:
+                              Category: 
                                  {
-                                  Wifi: boolean
-                                  house_Keeping : boolean
-                                  powerBackup:boolean
-                                  security:boolean (CCTV/Access Cards)
+                                   categoryId:int
+                                   categoryName:string
+                                   price:BigDecimal
                                  }
 
-                             Address:
-                                {
-                                 buildingNumber:string
-                                 area:string
-                                 city:string
-                                 state:string
-                                 country:string pincode:int
-                                 }
+                                 Location: 
+                                   {
+                                    latitude:double
+                                    longitude:double
+                                   }
+             
+                                  Amenities:
+                                    {
+                                     Wifi: boolean
+                                     house_Keeping : boolean
+                                     powerBackup:boolean
+                                     security:boolean (CCTV/Access Cards)
+                                    }
+
+                                   Address:
+                                    {
+                                      buildingNumber:string
+                                      area:string
+                                      city:string
+                                      state:string
+                                      country:string pincode:int
+                                     }
  
-      }  
+                  }  
 
                
