@@ -3,11 +3,11 @@
                            User:
                              {
                               name:string
-                              email_Id:string
-                              contactNumber:string
+                              emailId:string
+                              contactNumber:long
                               password:string
                               address:string
-                              aadhar_no:string
+                              uid:long
                                }
 
                           Space:
@@ -62,7 +62,7 @@
 
                 User:
                  {
-                  uid:int
+                  uid:long
                   name:string
                   role: string
                   password: string
