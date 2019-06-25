@@ -23,7 +23,7 @@
                           }
 
 
-                          ## Address:
+                          Address:
                                {
                                  buildingNumber:string
                                  area:string
@@ -33,7 +33,7 @@
                                  pincode:int
                                  }
 
-                          ## Amenities:
+                          Amenities:
                              {
                               Wifi: boolean
                               house_Keeping : boolean
@@ -42,7 +42,7 @@
                               }
 
 
-                      ## Category:
+                          Category:
                               {
                                categoryId:int
                                categoryName:string
