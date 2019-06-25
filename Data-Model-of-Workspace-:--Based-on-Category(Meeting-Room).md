@@ -3,12 +3,12 @@
               {
              categoryId: 1,
              categoryName:"Meeting Room",
-             price: 3000,
-                
+                             
                  space: {
                  spaceid: 1002,
                  spaceName: 'WorkX Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
+                 price: 3000,
                        address: {
   	                       buildingNumber: 200B,
   		               area: "WhiteField",
@@ -27,6 +27,7 @@
                  spaceid: 1001,
                  spaceName: 'Novotel Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
+                 price: 3000,
                        address: {
   	                       buildingNumber: 100A,
   		               area: "Koramangala",
@@ -45,6 +46,7 @@
                  spaceid: 1005,
                  spaceName: 'Innov8 Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
+                 price: 3000,
                        address: {
   	                       buildingNumber: 600D,
   		               area: "WhiteField",
