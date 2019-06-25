@@ -1,4 +1,6 @@
-       Categories:[
+If Clicked on Category: Meeting Room       
+
+Categories:[
            {
              categoryId: 1,
              categoryName:"Meeting Room",
@@ -24,7 +26,7 @@
 
            {
              categoryId: 2,
-             categoryName:"Dedicated Desk",
+             categoryName:"Meeting Room",
              price: 3000,
                 space: {
                  spaceid: 1002,
@@ -47,7 +49,7 @@
 
                {
              categoryId: 3,
-             categoryName:"Training Room",
+             categoryName:"Meeting Room",
              price: 4500,
                 space: {
                  spaceid: 1005,
