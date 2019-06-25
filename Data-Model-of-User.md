@@ -17,7 +17,7 @@
                          spaceId:int
                          spaceName:string
                          spaceImageUrl:string
-                         total_price:BigDecimal
+                         price:BigDecimal
                        
                              Location:
                                {
@@ -48,7 +48,6 @@
                                    {
                                     categoryId:int
                                     categoryName:string
-                                    price:BigDecimal
                                     }
                    }
 
