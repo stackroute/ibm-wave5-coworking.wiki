@@ -7,10 +7,10 @@
              {
                name:string
                emailId:string
-               contactNumber:string/int
+               contactNumber: long
                password:string
                address:string
-               uid:int
+               uid:long
                
                      Space:
                        {
