@@ -17,16 +17,19 @@
                                         space: {
                                              spaceid: 1002,
                                              spaceName: 'WorkX Office',
-                                             spaceImageUrl:' https://storage.googleapis.com/weworkintentional-design.png',                                    }
+                                             spaceImageUrl:' https://storage.googleapis.com/weworkintentional-design.png',                                    
+                                             price: 2500,
+                                             }
                                          },
                                          {
                                           categoryId: 2,
                                           categoryName:"Meeting Room",
-                                          price: 2500,
+                                          
                                              space: {
                                                   spaceid: 1001,
                                                   spaceName: 'Novotel Office',
                                                   spaceImageUrl:' https://storage.weworkimages/uniimages/intentional-design.png',
+                                                  price: 2500,
                                                     }
                                           },
                                           {
