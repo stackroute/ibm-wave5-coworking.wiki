@@ -1,44 +1,44 @@
-                   # user-service:
-                    User Registration:
-                      ### **User**
+# User-service                      
+### User Registration:
+                           User:
                              {
-                              name:string<br>
-                              email_Id:string<br>
-                              contactNumber:string<br>
-                              password:string<br>
-                              address:string<br>
-                              aadhar_no:string<br>
+                              name:string
+                              email_Id:string
+                              contactNumber:string
+                              password:string
+                              address:string
+                              aadhar_no:string
                                }
 
-                     ## Space:
+                          Space:
                           {
-                            spaceId:int<br>
-                            spaceName:string<br>
-                            spaceImageUrl:string<br>
-                            location:Location<br>
-                            category:Category<br>
-                            amenities:Amenities<br>
-                            address:Address<br>
-                            total_price:BigDecimal<br>
+                            spaceId:int
+                            spaceName:string
+                            spaceImageUrl:string
+                            location:Location
+                            category:Category
+                            amenities:Amenities
+                            address:Address
+                            total_price:BigDecimal
                           }
 
 
                           ## Address:
                                {
-                                 buildingNumber:string<br>
-                                 area:string<br>
-                                 city:string<br>
-                                 state:string<br>
-                                 country:string<br>
-                                 pincode:int<br>
+                                 buildingNumber:string
+                                 area:string
+                                 city:string
+                                 state:string
+                                 country:string
+                                 pincode:int
                                  }
 
                           ## Amenities:
                              {
-                              Wifi: boolean<br>
-                              house_Keeping : boolean<br>
-                              powerBackup:boolean<br>
-                              security:boolean  (CCTV/Access Cards)<br>
+                              Wifi: boolean
+                              house_Keeping : boolean
+                              powerBackup:boolean
+                              security:boolean  (CCTV/Access Cards)
                               }
 
 
@@ -49,12 +49,12 @@
                                price: BigDecimal
                                }
 
-### User-Profile
+### User-Profile:
 
              Profile:
                  {
                   user: User
-                  space: Space
+                  space : Space
                   }
 
 
@@ -172,20 +172,25 @@
                           spaceName:string
                           spaceImageUrl:string
                           totalprice:BigDecimal
-
                               Category: 
                                  {
                                    categoryId:int
                                    categoryName:string
                                    price:BigDecimal
-                                 }
-
+                                 },
+                                   Address:
+                                    {
+                                      buildingNumber:string
+                                      area:string
+                                      city:string
+                                      state:string
+                                      country:string pincode:int
+                                     },
                                  Location: 
                                    {
                                     latitude:double
                                     longitude:double
-                                   }
-             
+                                   },             
                                   Amenities:
                                     {
                                      Wifi: boolean
@@ -194,14 +199,6 @@
                                      security:boolean (CCTV/Access Cards)
                                     }
 
-                                   Address:
-                                    {
-                                      buildingNumber:string
-                                      area:string
-                                      city:string
-                                      state:string
-                                      country:string pincode:int
-                                     }
  
                   }  
 
