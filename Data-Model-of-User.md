@@ -78,13 +78,13 @@
                    spaceId:int
                    spaceName:string
                    spaceImageUrl:string
-                   total_price:BigDecimal
+                   price:BigDecimal
                   
                        category:
                         {
                          categoryId:int
                          categoryName:string
-                         price: BigDecimal                                                 
+                                                                      
                         }
                     
                        location:
@@ -120,14 +120,14 @@
             spaceId:int
             spaceName:string
             spaceImageUrl:stringt
-            total_price:BigDecimal
+            price:BigDecimal
 
                      Category:
                       {
                        categoryId:int
                        categoryName:string
                        space:Space
-                       price:BigDecimal
+                      
                        }
 
                      Location:
@@ -173,13 +173,13 @@
                           spaceId:int
                           spaceName:string
                           spaceImageUrl:string
-                          total_price:BigDecimal
+                          price:BigDecimal
 
                               Category: 
                                  {
                                    categoryId:int
                                    categoryName:string
-                                   price:BigDecimal
+                                  
                                  }
 
                                  Location: 
