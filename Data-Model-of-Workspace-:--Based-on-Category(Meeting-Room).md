@@ -25,9 +25,6 @@
 
 
            {
-             categoryId: 1,
-             categoryName:"Meeting Room",
-             price: 2500,
                 space: {
                  spaceid: 1001,
                  spaceName: 'Novotel Office',
@@ -49,10 +46,7 @@
 
 
                {
-             categoryId: 1,
-             categoryName:"Meeting Room",
-             price: 4500,
-                space: {
+                 space: {
                  spaceid: 1005,
                  spaceName: 'Innov8 Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
