@@ -117,7 +117,7 @@
           {
             spaceId:int
             spaceName:string
-            spaceImageUrl:stringt
+            spaceImageUrl:string
             totalprice:BigDecimal
 
                      Category:
