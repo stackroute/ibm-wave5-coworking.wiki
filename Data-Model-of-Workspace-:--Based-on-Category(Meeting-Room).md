@@ -5,7 +5,7 @@
              categoryName:"Meeting Room",
                              
                  space: {
-                 spaceid: 1002,
+                 spaceId: 1002,
                  spaceName: 'WorkX Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
                  price: 3000,
@@ -24,7 +24,7 @@
                          }
             },
                  space: {
-                 spaceid: 1001,
+                 spaceId: 1001,
                  spaceName: 'Novotel Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
                  price: 3000,
@@ -43,7 +43,7 @@
                          }
             },
                  space: {
-                 spaceid: 1005,
+                 spaceId: 1005,
                  spaceName: 'Innov8 Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
                  price: 3000,
