@@ -63,5 +63,4 @@
                      country:"India",
                      pincode: 560099
                     }
-        }
-]
+        }]
