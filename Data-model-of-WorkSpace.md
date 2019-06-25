@@ -20,19 +20,19 @@
                         longitude: '{{floating(-180.000001, 180)}}'
                         },
   			
-  		    address: 
-  		     {
-  		        buildingNumber: 100A,
-  			area: "Koramangala",
-                        city: "Bengaluru" ,
-                        state: "KA" ,
-                        country:"India",
-                        pincode: 560034
-                     },
+  		       address: 
+  		         {
+  		           buildingNumber: 100A,
+  			   area: "Koramangala",
+                           city: "Bengaluru" ,
+                           state: "KA" ,
+                           country:"India",
+                           pincode: 560034
+                          },
                       
                      
-                      amenities:
-                        {  
+                       amenities:
+                         {  
                           Wifi: 'true'
                           house_Keeping : 'true'
                           powerBackup: 'true'
