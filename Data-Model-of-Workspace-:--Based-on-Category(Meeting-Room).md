@@ -1,4 +1,4 @@
-Categories:[
+ Categories:[
            {
              categoryId: 1,
              categoryName:"Meeting Room",
@@ -17,7 +17,7 @@ Categories:[
                                    location:{
   	                                latitude: '{{floating(-90.000001, 90)}}',
                                         longitude: '{{floating(-180.000001, 180)}}'
-                                         }
+                                           }
                                 }
                          }
             },
