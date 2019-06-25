@@ -38,7 +38,7 @@
           
                                  Amenities:
                                   {
-                                     Wifi: boolean
+                                     wifi: boolean
                                      house_Keeping : boolean
                                      powerBackup:boolean
                                      security:boolean (CCTV/Access Cards)
