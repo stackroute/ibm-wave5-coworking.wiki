@@ -17,7 +17,7 @@
                          spaceId:int
                          spaceName:string
                          spaceImageUrl:string
-                         price:BigDecimal
+                         totalprice:BigDecimal
                        
                              Location:
                                {
@@ -48,6 +48,7 @@
                                    {
                                     categoryId:int
                                     categoryName:string
+                                    price:BigDecimal
                                     }
                    }
 
@@ -78,13 +79,13 @@
                    spaceId:int
                    spaceName:string
                    spaceImageUrl:string
-                   price:BigDecimal
+                   totalprice:BigDecimal
                   
                        category:
                         {
                          categoryId:int
                          categoryName:string
-                                                                      
+                         price:BigDecimal                                             
                         }
                     
                        location:
@@ -120,15 +121,15 @@
             spaceId:int
             spaceName:string
             spaceImageUrl:stringt
-            price:BigDecimal
+            totalprice:BigDecimal
 
                      Category:
                       {
                        categoryId:int
                        categoryName:string
-                       space:Space
-                      
-                       }
+                       price:BigDecimal
+                       space: Space
+                      }
 
                      Location:
                       {
@@ -173,13 +174,13 @@
                           spaceId:int
                           spaceName:string
                           spaceImageUrl:string
-                          price:BigDecimal
+                          totalprice:BigDecimal
 
                               Category: 
                                  {
                                    categoryId:int
                                    categoryName:string
-                                  
+                                   price:BigDecimal
                                  }
 
                                  Location: 
