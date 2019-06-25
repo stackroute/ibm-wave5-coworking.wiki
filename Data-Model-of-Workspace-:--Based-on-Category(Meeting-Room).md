@@ -25,7 +25,7 @@
 
 
            {
-             categoryId: 2,
+             categoryId: 1,
              categoryName:"Meeting Room",
              price: 2500,
                 space: {
@@ -49,7 +49,7 @@
 
 
                {
-             categoryId: 3,
+             categoryId: 1,
              categoryName:"Meeting Room",
              price: 4500,
                 space: {
