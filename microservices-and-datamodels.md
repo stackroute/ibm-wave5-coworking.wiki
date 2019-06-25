@@ -106,7 +106,7 @@
                           city:string
                           state:string
                           country:string
-                          pincode: 560095                   
+                          pincode: int                   
                          }
 
                      }
