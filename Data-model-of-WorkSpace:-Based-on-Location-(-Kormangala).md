@@ -14,6 +14,11 @@
                                        category: {
                                                categoryId: 1,
                                                categoryName:"Hot Desk",
+                                               price : 3200,
+                                                    Dimension{
+                                                        width: 10;
+                                                        height:  10;                   
+                                                             }
                                                   }
                                           }
                             },
@@ -31,6 +36,11 @@
                                                      category: {
                                                              categoryId: 1,
                                                              categoryName:"Hot Desk",
+                                                             price : 3200,
+                                                                Dimension{
+                                                                    width: 10;
+                                                                    height:  10;                   
+                                                                         }
                                                                  }
                                                         }
                                       },
@@ -48,6 +58,11 @@
                                                      category: {
                                                              categoryId: 1,
                                                              categoryName:"Hot Desk",
+                                                             price : 3200,
+                                                                   Dimension{
+                                                                        width: 10;
+                                                                        height:  10;                   
+                                                                            }
                                                                  }
                                                         }
                                       }
