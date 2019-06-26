@@ -49,6 +49,12 @@
                                     categoryId:int
                                     categoryName:string
                                     price:BigDecimal
+                                    additionAmenities: string
+                                    dimension:{
+                                                width:  string
+                                                height: string
+                                            
+                                               }
                                     }
                    }
 
