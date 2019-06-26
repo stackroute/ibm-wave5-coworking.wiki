@@ -3,12 +3,18 @@
               {
              categoryId: 1,
              categoryName:"Meeting Room",
+             price : 2500,
+                Dimension{
+                      width: 10;
+                      height:  10;                   
+                        }
+
                              
                  space: {
                  spaceId: 1002,
                  spaceName: 'WorkX Office',
                  spaceImageUrl:' https://storage.googleapis.com/weworkimages/uniimages/intentional-design.png',
-                 price: 3000,
+                 totalprice: 3000,
                        address: {
   	                       buildingNumber: 200B,
   		               area: "WhiteField",
