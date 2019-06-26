@@ -51,8 +51,8 @@
                                     price:BigDecimal
                                     additionAmenities: string
                                     dimension:{
-                                                width:  string
-                                                height: string
+                                                width:  int
+                                                height: int
                                             
                                                }
                                     }
