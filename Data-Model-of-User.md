@@ -91,7 +91,12 @@
                         {
                          categoryId:int
                          categoryName:string
-                         price:BigDecimal                                             
+                         price:BigDecimal  
+                         additionAmenities: string
+                               dimension:{
+                                        width:  int
+                                        height: int    
+                                         }                                           
                         }
                     
                        location:
@@ -100,13 +105,13 @@
                          longitude:double          
                          } 
 
-                      amenities:
-                        {  
-                          Wifi: boolean
-                          house_Keeping : boolean
-                          powerBackup:boolean
-                          security:boolean (CCTV/Access Cards)
-                         }
+                         amenities:
+                            {  
+                            Wifi: boolean
+                            house_Keeping : boolean
+                            powerBackup:boolean
+                            security:boolean (CCTV/Access Cards)
+                            }
                      
                        address:
                         {
@@ -134,7 +139,12 @@
                        categoryId:int
                        categoryName:string
                        price:BigDecimal
-                       space: Space
+                       additionAmenities: string
+                                    dimension:{
+                                                width:  int
+                                                height: int
+                                            
+                                               }
                       }
 
                      Location:
@@ -187,6 +197,12 @@
                                    categoryId:int
                                    categoryName:string
                                    price:BigDecimal
+                                   additionAmenities: string
+                                   dimension:{
+                                                width:  int
+                                                height: int
+                                            
+                                               }
                                  }
 
                                  Location: 
