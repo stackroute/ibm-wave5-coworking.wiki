@@ -4,7 +4,7 @@
              categoryId: 1,
              categoryName:"Meeting Room",
              price : 2500,
-             additionAmenities: string,
+             additionAmenities: string[],
                 Dimension{
                       width: 10;
                       height:  10;                   
