@@ -46,7 +46,7 @@
                                     categoryId:int
                                     categoryName:string
                                     price:BigDecimal
-                                    additionAmenities: string
+                                    additionAmenities: string[]
                                     dimension:{
                                                 width:  int
                                                 height: int
@@ -89,7 +89,7 @@
                          categoryId:int
                          categoryName:string
                          price:BigDecimal  
-                         additionAmenities: string
+                         additionAmenities: string[]
                                dimension:{
                                         width:  int
                                         height: int    
@@ -104,10 +104,7 @@
 
                          amenities:
                             {  
-                            Wifi: boolean
-                            house_Keeping : boolean
-                            powerBackup:boolean
-                            security:boolean (CCTV/Access Cards)
+                            amenities:String[]
                             }
                      
                        address:
@@ -136,7 +133,7 @@
                        categoryId:int
                        categoryName:string
                        price:BigDecimal
-                       additionAmenities: string
+                       additionAmenities: string[]
                                     dimension:{
                                                 width:  int
                                                 height: int
@@ -153,10 +150,7 @@
 
                      Amenities:
                       {
-                        Wifi: boolean
-                        house_Keeping : boolean
-                        powerBackup:boolean
-                        security:boolean (CCTV/Access Cards)
+                        amenities:String[]
                        }
             
 
@@ -194,7 +188,7 @@
                                    categoryId:int
                                    categoryName:string
                                    price:BigDecimal
-                                   additionAmenities: string
+                                   additionAmenities: string[]
                                    dimension:{
                                                 width:  int
                                                 height: int
@@ -210,10 +204,7 @@
              
                                   Amenities:
                                     {
-                                     Wifi: boolean
-                                     house_Keeping : boolean
-                                     powerBackup:boolean
-                                     security:boolean (CCTV/Access Cards)
+                                      amenities:String[]
                                     }
 
                                    Address:
