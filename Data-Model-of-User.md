@@ -38,7 +38,7 @@
           
                                  Amenities:
                                   {
-                                     aminities:String[]
+                                     amenities:String[]
                                    }
 
                                  Category:
