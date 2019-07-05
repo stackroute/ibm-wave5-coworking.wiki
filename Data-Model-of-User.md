@@ -38,10 +38,7 @@
           
                                  Amenities:
                                   {
-                                     wifi: boolean
-                                     house_Keeping : boolean
-                                     powerBackup:boolean
-                                     security:boolean (CCTV/Access Cards)
+                                     aminities:String[]
                                    }
 
                                  Category:
